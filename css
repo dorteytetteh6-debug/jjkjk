@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sam's Website</title>
+  <style>
+    .container {
+      width: 100%;
+      background-color: #f0f0f0;
+      padding: 10px;
+    }
+
+    /* Float left */
+    .left-box {
+      width: 45%;
+      float: left;
+      background-color: lightblue;
+      padding: 10px;
+    }
+
+    /* Float right */
+    .right-box {
+      width: 45%;
+      float: right;
+      background-color: lightgreen;
+      padding: 10px;
+    }
+
+    /* Clear float */
+    p {
+      clear: both;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="left-box">Left Content</div>
+    <div class="right-box">Right Content</div>
+  </div>
+  <p>This paragraph comes after the floated elements.</p>
+</body>
+</html>
